@@ -1,0 +1,88 @@
+body{
+  font-family: "Ubuntu", sans-serif !important;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+.container{
+    flex: 1;
+}
+
+.navbar {
+    background-color: #121212 !important;
+}
+
+#navbar-logo img{
+    height: auto !important;
+    width: 7rem !important;
+}
+.nav-item{
+    padding-right: 3px;
+}
+.search-bar:focus {
+    outline: none !important;
+    box-shadow: none !important;
+    border-color: black !important;
+}
+.search-bar{
+    border-radius: 50rem !important;
+}
+
+
+.site-footer {
+    border-top: 1px solid #444;
+}
+
+.footer-links a {
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover,
+.footer-social a:hover {
+    color: #ffcc70;
+}
+
+.footer-social i {
+    font-size: 1.2rem;
+    transition: color 0.3s ease;
+}
+.card{
+    border: none !important;
+}
+.card img{
+    border-radius: 1.5rem !important;
+}
+.container a{
+    text-decoration: none;
+}
+.card-text{
+    font-weight: 400;
+}
+
+.card-img-overlay{
+    opacity: 0 ;
+}
+
+.card-img-overlay:hover{
+    opacity: 0.2 ;
+    background-color: white;
+}
+
+
+.show-img{
+    height: 60vh;
+}
+.show-buttons{
+    display: flex;
+    
+}
+
+.show-card{
+    padding-left:0;
+    padding-right: 0;
+}
+
+.alert-heading{
+    text-align: center;
+}
